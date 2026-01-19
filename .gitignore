@@ -1,0 +1,6 @@
+.DS_Store
+.obsidian/workspace*
+.obsidian/**/*.json
+.obsidian/icons/
+.obsidian/plugins/
+.obsidian/file-recovery/
